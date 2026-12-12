@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>orange</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://orange1-creat.github.io/</id>
+  <link href="https://orange1-creat.github.io/" rel="alternate"/>
+  <link href="https://orange1-creat.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, orange</rights>
+  <subtitle>橙意满满的代码与生活</subtitle>
+  <title>OranGe</title>
+  <updated>2026-12-12T10:02:17.692Z</updated>
+  <entry>
+    <author>
+      <name>orange</name>
+    </author>
+    <category term="随笔" scheme="https://orange1-creat.github.io/categories/%E9%9A%8F%E7%AC%94/"/>
+    <category term="随笔" scheme="https://orange1-creat.github.io/tags/%E9%9A%8F%E7%AC%94/"/>
+    <content>
+      <![CDATA[<p>欢迎来到 OranGe，一个橙意满满的角落。</p><p>这个博客用来存放学习记录、技术笔记和生活中的小想法，基于 Hexo + Butterfly 搭建，主色是橙色 #FF7A1A。</p><span id="more"></span><h2 id="这里会有什么"><a href="#这里会有什么" class="headerlink" title="这里会有什么"></a>这里会有什么</h2><ul><li>技术笔记：踩过的坑、跑通的方案</li><li>学习记录：从零到一的路径</li><li>生活碎片：值得留下的瞬间</li></ul>]]>
+    </content>
+    <id>https://orange1-creat.github.io/2026/12/12/hello-orange/</id>
+    <link href="https://orange1-creat.github.io/2026/12/12/hello-orange/"/>
+    <published>2026-12-12T11:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>欢迎来到 OranGe，一个橙意满满的角落。</p>
+<p>这个博客用来存放学习记录、技术笔记和生活中的小想法，基于 Hexo + Butterfly 搭建，主色是橙色 #FF7A1A。</p>]]>
+    </summary>
+    <title>Hello OranGe</title>
+    <updated>2026-12-12T10:02:17.692Z</updated>
+  </entry>
+</feed>
