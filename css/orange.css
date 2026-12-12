@@ -1,0 +1,114 @@
+/* ============================================================
+   OranGe 站点自定义样式（橙色主题增强）
+   通过 _config.butterfly.yml → inject.head 引入
+   ============================================================ */
+
+/* 1. 顶部大图：橙色渐变遮罩，让整站统一为橙调 */
+#page-header:not(.not-top-img):before {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 138, 43, 0.62) 0%,
+    rgba(232, 89, 12, 0.45) 55%,
+    rgba(255, 179, 71, 0.55) 100%
+  ) !important;
+}
+
+/* 2. 站名 / 副标题 / 文章标题的立体阴影 */
+#site-title {
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+#site-subtitle {
+  letter-spacing: 0.08em;
+}
+
+#site-title,
+#site-subtitle,
+#page-header #post-info .post-title {
+  text-shadow: 0 6px 24px rgba(120, 45, 0, 0.35);
+}
+
+/* 3. 卡片圆角 + 橙色悬停效果 */
+.recent-post-item,
+.card-widget {
+  border-radius: 14px;
+}
+
+.recent-post-item {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recent-post-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgba(242, 101, 10, 0.16);
+}
+
+/* 4. 侧边栏卡片标题图标统一为橙色 */
+.card-widget .item-headline i {
+  color: #ff7a1a;
+}
+
+/* 5. 标签云 / 标签胶囊悬停渐变 */
+#aside-content .card-tag-cloud a:hover,
+#article-container .tag-link:hover {
+  color: #fff !important;
+  background: linear-gradient(135deg, #ff9a3c, #f2650a);
+  border-color: transparent !important;
+}
+
+/* 6. 分页当前页使用橙色渐变 */
+#pagination .page-number.current {
+  background: linear-gradient(135deg, #ff9a3c, #f2650a);
+}
+
+/* 7. 正文小标题加橙色竖条装饰 */
+#article-container h2 {
+  border-left: 5px solid #ff7a1a;
+  padding-left: 12px;
+}
+
+/* 8. 引用块使用浅橙背景 */
+#article-container blockquote {
+  background: rgba(255, 122, 26, 0.08);
+  border-left: 4px solid #ff7a1a;
+}
+
+/* 9. 行内代码浅橙底色 */
+#article-container code:not([class*='language-']) {
+  background: rgba(255, 122, 26, 0.12);
+  color: #e8590c;
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}
+
+/* 10. 链接悬停强调色 */
+#article-container a:hover {
+  color: #f2650a;
+}
+
+/* 11. 表格表头橙色 */
+#article-container table thead th {
+  background: rgba(255, 122, 26, 0.12);
+}
+
+/* 12. 暗色模式下遮罩加深，避免文字发白 */
+[data-theme='dark'] #page-header:not(.not-top-img):before {
+  background: linear-gradient(
+    135deg,
+    rgba(180, 60, 0, 0.6) 0%,
+    rgba(90, 30, 0, 0.6) 60%,
+    rgba(200, 90, 10, 0.5) 100%
+  ) !important;
+}
+
+/* 13. 首页副标题在窄屏下的字号微调 */
+@media screen and (max-width: 768px) {
+  #site-title {
+    font-size: 2.2rem;
+  }
+
+  #site-subtitle {
+    font-size: 1rem;
+  }
+}
