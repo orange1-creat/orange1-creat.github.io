@@ -112,3 +112,45 @@
     font-size: 1rem;
   }
 }
+
+/* ===== OranGe background layer: photo as backdrop + translucent page ===== */
+#web_bg {
+  background-image: url('/img/orange-ctf.jpg') !important;
+  background-size: cover !important;
+  background-position: center top !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+
+#page,
+#recent-posts > .recent-post-item,
+#aside-content .card-widget,
+.card-widget,
+#post-comment,
+#archive,
+#tag,
+#category {
+  background: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(8px) saturate(1.05);
+  -webkit-backdrop-filter: blur(8px) saturate(1.05);
+  border-radius: 12px;
+}
+
+[data-theme="dark"] #page,
+[data-theme="dark"] #recent-posts > .recent-post-item,
+[data-theme="dark"] #aside-content .card-widget,
+[data-theme="dark"] .card-widget,
+[data-theme="dark"] #post-comment,
+[data-theme="dark"] #archive,
+[data-theme="dark"] #tag,
+[data-theme="dark"] #category {
+  background: rgba(22, 22, 24, 0.74) !important;
+}
+
+#page-header.nav-fixed #nav {
+  background: rgba(255, 255, 255, 0.62) !important;
+  backdrop-filter: blur(8px);
+}
+[data-theme="dark"] #page-header.nav-fixed #nav {
+  background: rgba(18, 18, 20, 0.62) !important;
+}
